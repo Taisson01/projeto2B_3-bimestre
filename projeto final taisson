@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Funk Carioca</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.3/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="p-4 bg-dark text-white">
+    <nav class="container d-flex justify-content-between align-items-center">
+      <h1 class="h3 fst-italic">Funk Carioca</h1>
+      <ul class="nav">
+        <li class="nav-item"><a class="nav-link text-white" href="#inicio">Início</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#historia">História</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#subgeneros">Subgêneros</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#galeria">Galeria</a></li>
+        <li class="nav-item"><a class="nav-link text-white" href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container my-5">
+    <section id="inicio" class="text-center mb-5">
+      <h2 class="display-5 fw-bold">Bem-vindo ao universo do Funk Brasileiro</h2>
+      <p class="lead">Energia, resistência, cultura das periferias — tudo que pulsa no ritmo dos bailes.</p>
+    </section>
+
+    <section id="historia" class="mb-5">
+      <h2>Origens e Contexto Cultural</h2>
+      <p>O funk carioca ou baile funk nasceu nas favelas do Rio de Janeiro nos anos 1970, influenciado por Miami bass, freestyle e ritmos negros brasileiros :contentReference[oaicite:1]{index=1}. A história dos bailes teve início ainda nos anos 70, com o movimento Black Rio, que mesclava funk, soul, jazz e samba, sendo uma expressão cultural de ascensão e afirmação negra :contentReference[oaicite:2]{index=2}.</p>
+    </section>
+
+    <section id="subgeneros" class="mb-5">
+      <h2>Subgêneros e Evolução</h2>
+      <ul>
+        <li><strong>Funk Consciente:</strong> letras que denunciam exclusão social, desigualdade e racismo :contentReference[oaicite:3]{index=3}.</li>
+        <li><strong>Proibidão / Ostentação / Afrofunk / Bregafunk / Mandelão:</strong> diversas vertentes destacadas no Google Arts & Culture, mostrando a pluralidade estética e sociocultural do gênero :contentReference[oaicite:4]{index=4}.</li>
+        <li><strong>Bruxaria e Phonk:</strong> vertentes mais sombrias e pesadas vindas de São Paulo, com batidas marcantes e influência recente no TikTok e na cena global :contentReference[oaicite:5]{index=5}.</li>
+      </ul>
+    </section>
+
+    <section id="galeria" class="mb-5">
+      <h2>Galeria</h2>
+      <div class="row">
+        <div class="col-md-4"><img src="img/funk-oldschool.jpg" class="img-fluid rounded-3" alt="Baile funk antigo"></div>
+        <div class="col-md-4"><img src="img/funk-contemporaneo.jpg" class="img-fluid rounded-3" alt="Cultura funk contemporânea"></div>
+        <div class="col-md-4"><img src="img/funk-sampa.jpg" class="img-fluid rounded-3" alt="Funk em São Paulo"></div>
+      </div>
+    </section>
+
+    <section id="contato" class="mb-5">
+      <h2>Contate-nos</h2>
+      <form class="row g-3">
+        <div class="col-md-6">
+          <label class="form-label" for="nome">Nome</label>
+          <input type="text" class="form-control" id="nome" placeholder="Seu nome">
+        </div>
+        <div class="col-md-6">
+          <label class="form-label" for="email">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="Seu email">
+        </div>
+        <div class="col-12">
+          <label class="form-label" for="mensagem">Mensagem</label>
+          <textarea class="form-control" id="mensagem" rows="4" placeholder="Escreva sua mensagem"></textarea>
+        </div>
+        <div class="col-12">
+          <button type="submit" class="btn btn-primary">Enviar Mensagem</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="text-center py-3 bg-dark text-white">
+    <p>Explore a cultura, dance o ritmo, celebre a resistência. Funk é cultura.</p>
+    <p class="fst-italic">Desenvolvido com alma perifa.</p>
+  </footer>
+</body>
+</html>
